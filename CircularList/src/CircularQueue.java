@@ -19,7 +19,7 @@ public class CircularQueue {
 
         Node current = head;
         for (int i = 0; i < size; i++) {
-            System.out.print(current.value + " ");
+            System.out.print(current.val + " ");
             current = current.next;
         }
         System.out.println();

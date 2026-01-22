@@ -1,9 +1,9 @@
 public class Node {
-    int value;
+    int val;
     Node next;
 
     public Node(int value) {
-        this.value = value;
+        this.val = value;
         this.next = null;
     }
 }
